@@ -67,3 +67,24 @@ However. If you use the version number described above, the browser might think 
 Meanwhile, the server will (in this case) ignore anything from the `?` and on, and just serve the latest version of `card-tools.js`. Problem solved.
 
 > Note: The same trick works for images like `/local/my_background.png?v=253`.
+
+
+# Common problems
+If something is not working, the first thing you should do is to check for error messages on screen or in the home assistant and browser logs.
+
+### On screen
+![Error message](https://user-images.githubusercontent.com/1299821/51413795-59e55680-1b70-11e9-9135-6084da890d36.png)
+
+Example of a clear error message telling you exactly what to do. Read them.
+
+### Home Assistant log
+![Home Assistant Log](https://user-images.githubusercontent.com/1299821/51413911-b9dbfd00-1b70-11e9-82e7-b78eea0a69c8.png)
+
+You can find the Home Assistant log by going to `/dev-info and clicking the refresh symbol in the lower right corner. Look for anything that seems even remotely relevant. Most recent things are at the bottom.
+
+### Browser log
+![Browser log](https://user-images.githubusercontent.com/1299821/51413998-1dfec100-1b71-11e9-8ae4-ee377a0a6135.png)
+
+In Google Chrome you can reach the browser log via ctrl+alt+j, cmd+alt+j or by right-clicking the page, selecting "Inspect" and then "Console at the top of the panel that pops up.
+
+In the example above, the log says that the file `not-card-modder.js` can't be found. Perhaps I specified the wrong url in my `resources`?
