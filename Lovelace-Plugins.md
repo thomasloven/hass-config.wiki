@@ -66,7 +66,7 @@ However. If you use the version number described above, the browser might think 
 
 Meanwhile, the server will (in this case) ignore anything from the `?` and on, and just serve the latest version of `card-tools.js`. Problem solved.
 
-### Seriously, this is important. Every time you change anything with the .js files you MUST update the version number
+### Seriously, this is important. Every time you change anything with the .js files you MUST update the version number.
 
 > Note: The version number doesn't have to be a number. As long as theres *something* after the `?` and this *something* is *unique* and has never been used before by you for that file, the trick will work.
 
