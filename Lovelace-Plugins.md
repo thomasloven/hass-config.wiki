@@ -40,3 +40,7 @@ The `url` is the path to your downloaded file. Replace `<config directory>/www/`
 Adding `?v=1` will help you if you ever update the plugin. More on this later.
 
 `type` is usually either `js` or `module`. Check the documentation for the plugin to be sure.
+
+### 4: Use the plugin
+
+Here I can't help you. Read the documentation to find out how the plugin is used.
