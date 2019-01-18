@@ -37,8 +37,7 @@ views:
 
 The `url` is the path to your downloaded file. Replace `<config directory>/www/` with `/local/`.
 
-Adding `?v=1` will help you if you ever update the plugin. More on this later.
-[https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins#installing-a-plugin]
+Adding `?v=1` will help you if you ever update the plugin. See [Updating a plugin](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins#updating-a-plugin)
 
 `type` is usually either `js` or `module`. Check the documentation for the plugin to be sure.
 
