@@ -88,3 +88,17 @@ You can find the Home Assistant log by going to `/dev-info and clicking the refr
 In Google Chrome you can reach the browser log via ctrl+alt+j, cmd+alt+j or by right-clicking the page, selecting "Inspect" and then "Console at the top of the panel that pops up.
 
 In the example above, the log says that the file `not-card-modder.js` can't be found. Perhaps I specified the wrong url in my `resources`?
+
+## Some common error messages:
+
+### `Uncaught SyntaxError: Unexpected token <`
+You didn't download the Raw version from github. See Install step 2 above.
+
+### `Uncaught SyntaxError: Unexpected identifier`
+You may have specified the resource as `type: js` when it's supposed to be `type: module`. Read the docs again to make sure.
+
+### `Cannot call a class constructor without |new|` / `Class constructor [...] cannot be invoked without 'new'`
+Make sure to configure your [`frontend`](https://www.home-assistant.io/components/frontend/) with `javascript_version: latest`
+
+## Plugins don't work on iOS devices
+Make sure to configure your [`frontend`](https://www.home-assistant.io/components/frontend/) with `javascript_version: latest`
