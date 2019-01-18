@@ -91,13 +91,13 @@ In the example above, the log says that the file `not-card-modder.js` can't be f
 
 ## Some common error messages:
 
-### `Uncaught SyntaxError: Unexpected token <`
+#### `Uncaught SyntaxError: Unexpected token <`
 You didn't download the Raw version from github. See Install step 2 above.
 
-### `Uncaught SyntaxError: Unexpected identifier`
+#### `Uncaught SyntaxError: Unexpected identifier`
 You may have specified the resource as `type: js` when it's supposed to be `type: module`. Read the docs again to make sure.
 
-### `Cannot call a class constructor without |new|` / `Class constructor [...] cannot be invoked without 'new'`
+#### `Cannot call a class constructor without |new|` / `Class constructor [...] cannot be invoked without 'new'`
 Make sure to configure your [`frontend`](https://www.home-assistant.io/components/frontend/) with `javascript_version: latest`
 
 ## Plugins don't work on iOS devices
