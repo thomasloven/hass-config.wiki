@@ -108,6 +108,6 @@ Make sure to configure your [`frontend`](https://www.home-assistant.io/component
 Make sure to configure your [`frontend`](https://www.home-assistant.io/components/frontend/) with `javascript_version: latest`
 
 ## Things suddenly stopped working
-*First* make sure you have the latest version of the plugin. Even if you didn't change anything. *Then* ask for help.
+*First* make sure you have the latest version of the plugin. Even if you didn't change anything. This includes reading the docs again. *Then* ask for help.
 
 > Note: If the plugin requires other plugins, such as card-tools (read the docs again to see if they do), make sure those are updated too.
