@@ -23,7 +23,7 @@ If `www/` doesn't exist, you should create it *and then restart Home Assistant.*
 > ```
 
 ### 3: Import the plugin in your lovelace config
-If you are using [Lovelace YAML Mode](https://www.home-assistant.io/lovelace/yaml-mode/) add a `resources:` section to your `ui-lovelace.yaml`.
+**If you are using [Lovelace YAML Mode](https://www.home-assistant.io/lovelace/yaml-mode/)** add a `resources:` section to your `ui-lovelace.yaml`.
 
 E.g.
 ```yaml
@@ -41,7 +41,7 @@ Adding `?v=1` will help you if you ever update the plugin. See [Updating a plugi
 
 `type` is usually either `js` or `module`. Check the documentation for the plugin to be sure.
 
-If you are using the GUI editor for Lovelace, you can add the resources section using the Raw config editor, which you reach by entering Edit mode and then clicking the three dots in the top right corner.
+**If you are using the GUI editor** for Lovelace, you can add the resources section using the Raw config editor, which you reach by entering Edit mode and then clicking the three dots in the top right corner.
 
 ### 4: Use the plugin
 
