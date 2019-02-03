@@ -75,10 +75,13 @@ $ docker-compose logs -f
 
 ### Maintenance
 To get the latest version of the backend or frontend, simply perform a `git pull`.
-If the backend is updated, you probably need to restart everything. Easily done with
+
+Since `./home-assistant` is bound to `/usr/src/app` in the container, you will always run whatever code you currently have checked out, rather than the version installed in the container.
+
+After changes to the backend you can restart the service with
 ```
-$ docker-compose down
-$ docker-compose up -d
+$ docker-compose stop hass
+$ docker-compose up -d hass
 ```
 
 If there have been any changes to the node modules of the home-assistant-polymer repo, you may need to run `script/bootstrap` or `yarn` inside that container.
