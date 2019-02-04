@@ -26,6 +26,8 @@ This is a bit of a different approach depending on how you installed Home Assist
 
 **Using an nginx proxy or similar**
 
+This is the method that's most likely to survive through a Home Assistant update.
+
 If you use nginx or apache or something to connect your home-assistant instance to the world and/or add SSL encryption, you can just intercept all trafic going to `http(s)://your.ha.address/static/icons` by placing the icons in `<your ha config directory>/www/icons/` and adding a routing rule to your config. For nginx, that would look something like:
 
 ```conf
