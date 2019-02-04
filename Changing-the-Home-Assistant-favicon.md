@@ -45,7 +45,7 @@ You can probably mount a directory containing your icons with `-v "icons_directo
 
 **Hassio**
 
-You're on your own, but @frenck will probably make a plugin for it any second now...
+You're on your own, but [Frenck](https://github.com/frenck) will probably make a plugin for it any second now...
 
 **Using my [dev setup](https://github.com/thomasloven/hass-config/wiki/Dev-Setup)**
 
