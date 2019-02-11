@@ -45,7 +45,7 @@ To get started; in your root directory, run
 ```
 $ docker-compose build
 $ docker-compose run polymer script/bootstrap
-$ docker-up
+$ docker-compose up
 ```
 
 ## Configuring Home Assistant
