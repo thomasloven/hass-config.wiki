@@ -9,7 +9,7 @@ My development root directory contains:
 
 - `config/` - My dev configuration for Home Assistant
 - `home-assistant-polymer/` - clone of https://github.com/home-assistant/home-assistant-polymer
-- `home-assistant.io/` - clone of https://github.com/home-assistant/home-assistant
+- `home-assistant.io/` - clone of https://github.com/home-assistant/home-assistant.io
 - `home-assistant/` - clone of https://github.com/home-assistant/home-assistant
 - `docker-compose.yml` - The docker-compose file running everything
 
