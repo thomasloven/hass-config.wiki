@@ -86,23 +86,26 @@ Example of a clear error message telling you exactly what to do. Read them.
 
 You can find the Home Assistant log by going to `/dev-info and clicking the refresh symbol in the lower right corner. Look for anything that seems even remotely relevant. Most recent things are at the bottom.
 
-### Browser log
+### Browser console
 ![Browser log](https://user-images.githubusercontent.com/1299821/51413998-1dfec100-1b71-11e9-8ae4-ee377a0a6135.png)
 
-In Google Chrome you can reach the browser log via F12, ctrl+shift+j, cmd+alt+j or by right-clicking the page, selecting "Inspect" and then "Console at the top of the panel that pops up.
+In Google Chrome you can reach the browser console via F12, ctrl+shift+j, cmd+alt+j or by right-clicking the page, selecting "Inspect" and then "Console at the top of the panel that pops up. All browsers have something similar. For mobile browsers, you may have to connect your phone to a computer and debug from there.
 
 In the example above, the log says that the file `not-card-modder.js` can't be found. Perhaps I specified the wrong url in my `resources`?
 
 ## Some common error messages:
 
 #### `Cannot convert undefined or null to object at Function.getPrototypeOf`
-This is due to a change in Home Assistant 0.88. If the card you are trying to use depends on card-tools, update card-tools
+This is due to a change in Home Assistant 0.88 and requires an update to the card. If the card you are trying to use depends on card-tools, updating card-tools will fix it.
 
 #### `Uncaught SyntaxError: Unexpected token <`
 You didn't download the Raw version from github. See Install step 2 above.
 
 #### `Uncaught SyntaxError: Unexpected identifier`
 You may have specified the resource as `type: js` when it's supposed to be `type: module`. Read the docs again to make sure.
+
+### `Can't find card-tools` but card-tools is installed (you can see the green text in the browser console)
+You may have specified card-tools as `type: module`. It should be `type: js`.
 
 #### `Cannot call a class constructor without |new|` / `Class constructor [...] cannot be invoked without 'new'`
 Make sure to configure your [`frontend`](https://www.home-assistant.io/components/frontend/) with `javascript_version: latest`
@@ -115,7 +118,8 @@ Make sure to configure your [`frontend`](https://www.home-assistant.io/component
 - *First* make sure you have the latest version of the plugin and any dependencies (such as card-tools). Even if you didn't change anything. This includes reading the docs again - things change.
 - Update the version numbers as described in [Updating a Plugin](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins#updating-a-plugin)
 - Clear your cache (See below)
-- Go through the [Common Problems](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins#common-problems) section again.
+- Try again
+- If it doesn't work, go through the [Common Problems](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins#common-problems) section *again*.
 - *Then* ask for help.
 
 ### Clearing cache
