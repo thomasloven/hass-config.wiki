@@ -89,7 +89,7 @@ You can find the Home Assistant log by going to `/dev-info and clicking the refr
 ### Browser console
 ![Browser log](https://user-images.githubusercontent.com/1299821/51413998-1dfec100-1b71-11e9-8ae4-ee377a0a6135.png)
 
-In Google Chrome you can reach the browser console via F12, ctrl+shift+j, cmd+alt+j or by right-clicking the page, selecting "Inspect" and then "Console at the top of the panel that pops up. All browsers have something similar. For mobile browsers, you may have to connect your phone to a computer and debug from there.
+In Google Chrome you can reach the browser console via F12, ctrl+shift+j, cmd+alt+j or by right-clicking the page, selecting "Inspect" and then "Console" at the top of the panel that pops up. All browsers have something similar. For mobile browsers, you may have to connect your phone to a computer and debug from there.
 
 In the example above, the log says that the file `not-card-modder.js` can't be found. Perhaps I specified the wrong url in my `resources`?
 
