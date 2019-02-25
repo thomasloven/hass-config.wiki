@@ -39,7 +39,7 @@ The `url` is the path to your downloaded file. Replace `<config directory>/www/`
 
 Adding `?v=1` will help you if you ever update the plugin. See [Updating a plugin](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins#updating-a-plugin)
 
-`type` is usually either `js` or `module`. Check the documentation for the plugin to be sure.
+`type` is usually either `js` or `module`. Check the documentation for the plugin to be sure, but most of the time `js` is what you want.
 
 **If you are using the GUI editor** for Lovelace, you can add the resources section using the Raw config editor, which you reach by entering Edit mode and then clicking the three dots in the top right corner.
 
@@ -89,11 +89,14 @@ You can find the Home Assistant log by going to `/dev-info and clicking the refr
 ### Browser log
 ![Browser log](https://user-images.githubusercontent.com/1299821/51413998-1dfec100-1b71-11e9-8ae4-ee377a0a6135.png)
 
-In Google Chrome you can reach the browser log via ctrl+shift+j, cmd+alt+j or by right-clicking the page, selecting "Inspect" and then "Console at the top of the panel that pops up.
+In Google Chrome you can reach the browser log via F12, ctrl+shift+j, cmd+alt+j or by right-clicking the page, selecting "Inspect" and then "Console at the top of the panel that pops up.
 
 In the example above, the log says that the file `not-card-modder.js` can't be found. Perhaps I specified the wrong url in my `resources`?
 
 ## Some common error messages:
+
+#### `Cannot convert undefined or null to object at Function.getPrototypeOf`
+This is due to a change in Home Assistant 0.88. If the card you are trying to use depends on card-tools, update card-tools
 
 #### `Uncaught SyntaxError: Unexpected token <`
 You didn't download the Raw version from github. See Install step 2 above.
@@ -108,6 +111,16 @@ Make sure to configure your [`frontend`](https://www.home-assistant.io/component
 Make sure to configure your [`frontend`](https://www.home-assistant.io/components/frontend/) with `javascript_version: latest`
 
 ## Things suddenly stopped working
-*First* make sure you have the latest version of the plugin. Even if you didn't change anything. This includes reading the docs again. *Then* ask for help.
 
-> Note: If the plugin requires other plugins, such as card-tools (read the docs again to see if they do), make sure those are updated too.
+- *First* make sure you have the latest version of the plugin and any dependencies (such as card-tools). Even if you didn't change anything. This includes reading the docs again - things change.
+- Update the version numbers as described in [Updating a Plugin](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins#updating-a-plugin)
+- Clear your cache (See below)
+- Go through the [Common Problems](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins#common-problems) section again.
+- *Then* ask for help.
+
+### Clearing cache
+In Google Chrome, the best way to clear your cache is:
+
+- Press F12 to open the developers console
+- Right click the refresh button to the left of the address bar
+- Select the bottom option to reset the cache and perform a hard refresh.
