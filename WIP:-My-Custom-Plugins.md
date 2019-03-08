@@ -12,22 +12,19 @@
 [Utilities](#utilities)
 - [card-modder](#card-modder)
 - [popup-card](#popup-card)
-
-
-
-
-
-- card-loader
 - auto-entities
 - state-switch
 - layout-card
 - gap-card
+- card-loader
 - browser-commander
 - lovelace-player
 - fullykiosk
 
+Other
 - hass-fontawesome
 
+---
 
 # [card-tools](https://github.com/thomasloven/lovelace-card-tools)
 `Card-tools` is a library of useful functions for custom card developers. It helps doing things such as creating cards or entity rows, get access to the LitElement base class, get information about the system or lovelace configuration, render templates etc.
