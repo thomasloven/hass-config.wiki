@@ -6,6 +6,8 @@
 [Entity rows](#entity-rows)
 - [slider-entity-row](#slider-entity-row)
 - [fold-entity-row](#fold-entity-row)
+- [toggle-lock-entity-row](#toggle-lock-entity-row)
+- [time-input-row](#time-input-row)
 
 [Utilities](#utilities)
 - [card-modder](#card-modder)
@@ -13,8 +15,7 @@
 
 
 
-- toggle-lock-entity-row
-- time-input-row
+
 
 - card-loader
 - auto-entities
@@ -47,6 +48,12 @@ This plugin can be used to add a slider to certain rows in an entities card. Cur
 
 ## [fold-entity-row](https://github.com/thomasloven/lovelace-fold-entity-row)
 `Fold-entity-row` adds a collapsible group of entities to an entities card. Useful for keeping switches close, but out of sight.
+
+## [toggle-lock-entity-row](https://github.com/thomasloven/lovelace-toggle-lock-entity-row)
+`Toggle-lock-entity-row` can help you avoid accidentally toggling an entity by making you click it twice.
+
+## [time-input-row](https://github.com/thomasloven/lovelace-time-input-row)
+`Time-input-row` lets you change the value of an [`input_datetime`](https://www.home-assistant.io/components/input_datetime/) right on the entities card, without having to open up its more-info dialog.
 
 
 # Utilities
