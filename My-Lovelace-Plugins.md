@@ -17,8 +17,8 @@
 - [popup-card](#popup-card)
 - [auto-entities](#auto-entities)
 - [state-switch](#state-switch)
-- layout-card
-- gap-card
+- [layout-card](#layout-card)
+- [gap-card](#gap-card)
 - card-loader
 - browser-commander
 - lovelace-player
@@ -69,3 +69,9 @@ Automatically populate a card with entities based on a number of filters. This c
 
 ## [state-switch](https://github.com/thomasloven/lovelace-state-switch)
 `State-switch` works a bit like [`conditional`](https://www.home-assistant.io/lovelace/conditional/) but is much more powerful and supports several cases. It can replace cards based on e.g. the state of an entity, the current user or which device you are viewing the interface from.
+
+## [layout-card](https://github.com/thomasloven/lovelace-layout-card)
+`Layout-card` gives you more control of where your cards end up on screen. In the simplest configuration, you shouldn't see any difference. But then there are lots of configuration options.
+
+## [gap-card](https://github.com/thomasloven/lovelace-gap-card)
+`Gap-card` is the perfect companion to `layout-card`. In short (and long), it's *nothing*. Just an empty space.
