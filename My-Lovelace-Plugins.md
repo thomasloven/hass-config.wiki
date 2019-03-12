@@ -67,5 +67,5 @@ This plugin can be used to add a slider to certain rows in an entities card. Cur
 ## [auto-entities](https://github.com/thomasloven/lovelace-auto-entities)
 Automatically populate a card with entities based on a number of filters. This can e.g. make a `glanc`e card which shows all the lights which are turned on, or an `entities` cards which lists all the things with low battery, or every light which is currently set to a red-ish hue.
 
-##[state-switch](https://github.com/thomasloven/lovelace-state-switch)
+## [state-switch](https://github.com/thomasloven/lovelace-state-switch)
 `State-switch` works a bit like [`conditional`](https://www.home-assistant.io/lovelace/conditional/) but is much more powerful and supports several cases. It can replace cards based on e.g. the state of an entity, the current user or which device you are viewing the interface from.
