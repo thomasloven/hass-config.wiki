@@ -15,8 +15,8 @@
 [Utilities](#utilities)
 - [card-modder](#card-modder)
 - [popup-card](#popup-card)
-- auto-entities
-- state-switch
+- [auto-entities](#auto-entities)
+- [state-switch](#state-switch)
 - layout-card
 - gap-card
 - card-loader
@@ -59,7 +59,13 @@ This plugin can be used to add a slider to certain rows in an entities card. Cur
 # Utilities
 
 ## [card-modder](https://github.com/thomasloven/lovelace-card-modder)
-Card-modder lets you inject CSS styles into a lovelace card. It can be used to change the looks of a single card, and has a bit more power than a Home Assistant theme. It can also be used to animate cards and to make their looks change dynamically based on e.g. the state of an entity.
+`Card-modder` lets you inject CSS styles into a lovelace card. It can be used to change the looks of a single card, and has a bit more power than a Home Assistant theme. It can also be used to animate cards and to make their looks change dynamically based on e.g. the state of an entity.
 
 ## [popup-card](https://github.com/thomasloven/lovelace-popup-card)
-Popup-card lets you replace the more-info dialog that normally pops up when you click e.g. an entity in an entities card with a card of your own design.
+`Popup-card` lets you replace the `more-info` dialog that normally pops up when you click e.g. an entity in an `entities` card with a card of your own design.
+
+## [auto-entities](https://github.com/thomasloven/lovelace-auto-entities)
+Automatically populate a card with entities based on a number of filters. This can e.g. make a `glanc`e card which shows all the lights which are turned on, or an `entities` cards which lists all the things with low battery, or every light which is currently set to a red-ish hue.
+
+##[state-switch](https://github.com/thomasloven/lovelace-state-switch)
+`State-switch` works a bit like [`conditional`](https://www.home-assistant.io/lovelace/conditional/) but is much more powerful and supports several cases. It can replace cards based on e.g. the state of an entity, the current user or which device you are viewing the interface from.
