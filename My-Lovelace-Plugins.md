@@ -19,12 +19,13 @@
 - [state-switch](#state-switch)
 - [layout-card](#layout-card)
 - [gap-card](#gap-card)
-- card-loader
-- browser-commander
-- lovelace-player
-- fullykiosk
+
 
 Other
+- [browser-commander](#browser-commander)
+- lovelace-player
+- fullykiosk
+- card-loader
 - hass-fontawesome
 
 ---
@@ -75,3 +76,8 @@ Automatically populate a card with entities based on a number of filters. This c
 
 ## [gap-card](https://github.com/thomasloven/lovelace-gap-card)
 `Gap-card` is the perfect companion to `layout-card`. In short (and long), it's *nothing*. Just an empty space.
+
+# Other
+
+## [browser-commmander](https://github.com/thomasloven/lovelace-browser-commander)
+`Browser-commander` allows you a bit of controll over any browser currently viewing your lovelace configuration *from the backend*. You can e.g. use it to pop up a camera feed on your living room dashboard when someone rings the doorbell, or show a message on all screens when it's bedtime.
