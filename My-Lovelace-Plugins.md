@@ -91,3 +91,6 @@ In a recent update, the way lovelace loads custom cards changed, and this caused
 
 ## [hass-fontawesome](https://github.com/thomasloven/hass-fontawesome)
 This isn't a lovelace plugin, but a Home Assistant plugin. It allows you to use icons from the [FontAwesome](https://fontawesome.com/) iconset as well as the default [Material Design Icons](https://materialdesignicons.com).
+
+---
+<a href="https://www.buymeacoffee.com/uqD6KHCdJ" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/white_img.png" alt="Buy Me A Coffee" style="height: auto !important;width: auto !important;" ></a>
