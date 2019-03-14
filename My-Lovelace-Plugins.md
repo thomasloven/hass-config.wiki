@@ -19,7 +19,7 @@
 - [gap-card](#gap-card)
 
 
-Other
+[Other](#other)
 - [browser-commander](#browser-commander)
 - [lovelace-player](#lovelace-player)
 - [fullykiosk](#fullykiosk)
