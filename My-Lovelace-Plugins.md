@@ -26,7 +26,13 @@
 - [card-loader](#card-loader)
 - [hass-fontawesome](#hass-fontawesome)
 
+[If you run into problems](#if-you-run-into-problems)
+
 ---
+# Lovelace Plugins
+This is a listing of my plugins for Home Assistant in general and the Lovelace frontend in particular.
+
+
 
 # [card-tools](https://github.com/thomasloven/lovelace-card-tools)
 `Card-tools` is a library of useful functions for custom card developers. It helps doing things such as creating cards or entity rows, get access to the LitElement base class, get information about the system or lovelace configuration, render templates etc.
@@ -91,6 +97,31 @@ In a recent update, the way lovelace loads custom cards changed, and this caused
 
 ## [hass-fontawesome](https://github.com/thomasloven/hass-fontawesome)
 This isn't a lovelace plugin, but a Home Assistant plugin. It allows you to use icons from the [FontAwesome](https://fontawesome.com/) iconset as well as the default [Material Design Icons](https://materialdesignicons.com).
+
+
+# If you run into problems
+If you need help installing and getting things to work, start by reading [this guide](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins).
+
+If something suddenly stops working, start by reading [this guide](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins).
+
+If you don't know how to use a plugin or have questions about their capabilities, try asking in [the forums](https://community.home-assistant.io) or the [Home Assistant Discord Chat Server](https://discord.gg/c5DvZ4e).
+
+For feature requests, raise an issue on the relevant github repository.
+
+For bug reports, raise a github issue on the relevant repository.
+Since the guide linked twice above clearly tells you to make sure you have the latest version of everything involved (Home Assistant, plugin, card-tools) before reporting a bug, I won't tell you again to do so.
+
+Please note that a propper bug report should contain the following:
+
+- Relevant information about your setup
+- What you were trying to do
+- How you were trying to do it
+- What you expected to happen (bonus points if you add *why* you expected that to happen)
+- What happened instead
+- What other things you have tried in order to fix it
+- Relevant screenshots
+
+I'm just one guy, and I have a full time job and a family. Issues not complying with this may be deemed unworthy of what little time I have, and closed without comment.
 
 ---
 <a href="https://www.buymeacoffee.com/uqD6KHCdJ" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/white_img.png" alt="Buy Me A Coffee" style="height: auto !important;width: auto !important;" ></a>
