@@ -109,7 +109,7 @@ If you don't know how to use a plugin or have questions about their capabilities
 For feature requests, raise an issue on the relevant github repository.
 
 For bug reports, raise a github issue on the relevant repository.
-Since the guide linked twice above clearly tells you to make sure you have the latest version of everything involved (Home Assistant, plugin, card-tools) before reporting a bug, I won't tell you again to do so.
+Since the guide linked twice above clearly tells you to make sure you have the latest version of everything involved (Home Assistant, plugin, card-tools) before reporting a bug, I won't tell you again to do so first.
 
 Please note that a propper bug report should contain the following:
 
