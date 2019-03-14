@@ -1,5 +1,3 @@
-# WORK IN PROGRESS
-
 # Contents
 - [card-tools](#card-tools)
 
@@ -23,10 +21,10 @@
 
 Other
 - [browser-commander](#browser-commander)
-- lovelace-player
-- fullykiosk
-- card-loader
-- hass-fontawesome
+- [lovelace-player](#lovelace-player)
+- [fullykiosk](#fullykiosk)
+- [card-loader](#card-loader)
+- [hass-fontawesome](#hass-fontawesome)
 
 ---
 
@@ -81,3 +79,15 @@ Automatically populate a card with entities based on a number of filters. This c
 
 ## [browser-commmander](https://github.com/thomasloven/lovelace-browser-commander)
 `Browser-commander` allows you a bit of controll over any browser currently viewing your lovelace configuration *from the backend*. You can e.g. use it to pop up a camera feed on your living room dashboard when someone rings the doorbell, or show a message on all screens when it's bedtime.
+
+## [lovelace-player](https://github.com/thomasloven/lovelace-player)
+`Lovelace-player` can turn any browser that's currently viewing your lovelace interface into a [`media_player`](https://www.home-assistant.io/components/media_player/) capable of e.g. receiving TTS messages. Might be useful for a dashboard tablet.
+
+## [fullykiosk](https://github.com/thomasloven/lovelace-fullykiosk)
+The Android app [Fully Kiosk Browser](https://www.ozerov.de/fully-kiosk-browser/) is very useful for Home Automation dashboards, due to a number of functions other browsers don't have (and *shouldn't* have - they are abhorrable from a security perspective). This plugin helps Home Assistant take advantage of them.
+
+## [card-loader](https://github.com/thomasloven/lovelace-card-loader)
+In a recent update, the way lovelace loads custom cards changed, and this caused trouble with a few custom cards which in turn load other custom cards. `card-loader` was made as a way of avoiding those problems. Since then all cards that *I* know had that problem have been fixed, and shouldn't need `card-loader` anymore.
+
+## [hass-fontawesome](https://github.com/thomasloven/hass-fontawesome)
+This isn't a lovelace plugin, but a Home Assistant plugin. It allows you to use icons from the [FontAwesome](https://fontawesome.com/) iconset as well as the default [Material Design Icons](https://materialdesignicons.com).
