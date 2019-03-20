@@ -1,5 +1,7 @@
 This is a listing of my plugins for Home Assistant in general and the Lovelace frontend in particular.
 
+General instructions for how to install, use and debug lovelace plugins can be found [here](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins).
+
 # Contents
 - [card-tools](#card-tools)
 
