@@ -122,6 +122,16 @@ Make sure to configure your [`frontend`](https://www.home-assistant.io/component
 - If it doesn't work, go through the [Common Problems](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins#common-problems) section *again*.
 - *Then* ask for help.
 
+If you need to go that far, including as many as possible of the following points in your question will get you better help faster:
+
+- Relevant information about your setup
+- What you were trying to do
+- How you were trying to do it
+- What you expected to happen (bonus points if you add *why* you expected that to happen)
+- What happened instead
+- What other things you have tried in order to fix it
+- Relevant screenshots
+
 ### Clearing cache
 In Google Chrome, the best way to clear your cache is:
 
