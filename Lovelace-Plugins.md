@@ -42,6 +42,8 @@ Adding `?v=1` will help you if you ever update the plugin. See [Updating a plugi
 `type` is usually either `js` or `module`. Check the documentation for the plugin to be sure, but most of the time `js` is what you want.
 
 **If you are using the GUI editor** for Lovelace, you can add the resources section using the Raw config editor, which you reach by entering Edit mode and then clicking the three dots in the top right corner.
+![raw](https://user-images.githubusercontent.com/1299821/55429846-b14e6c80-558c-11e9-81f3-2a7099d26e0c.gif)
+
 
 ### 4: Use the plugin
 
