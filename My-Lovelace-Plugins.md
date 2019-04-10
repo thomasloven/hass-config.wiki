@@ -7,6 +7,8 @@ General instructions for how to install, use and debug lovelace plugins can be f
 
 [Cards](#cards)
 - [useful-markdown-card](#useful-markdown-card)
+- [more-info-card](#more-info-card)
+- [theme-maker](#theme-maker)
 
 [Entity rows](#entity-rows)
 - [slider-entity-row](#slider-entity-row)
@@ -44,6 +46,11 @@ General instructions for how to install, use and debug lovelace plugins can be f
 ## [useful-markdown-card](https://github.com/thomasloven/lovelace-useful-markdown-card)
 `Useful-markdown-card` is a replacement for the core [markdown card](https://www.home-assistant.io/lovelace/markdown/). The difference is that the `useful-markdown-card` can display entity states and change its contents dynamically to reflect state changes.
 
+## [more-info-card](https://github.com/thomasloven/lovelace-more-info-card)
+`More-info-card` takes the more-info dialog of an entity, and places it in a card in your lovelace view.
+
+## [theme-maker](https://github.com/thomasloven/lovelace-theme-maker)
+`Theme-maker` is a card which helps you design and try out home-assistant themes.
 
 # Entity rows
 Entity rows are meant to be used in an [entities card](https://www.home-assistant.io/lovelace/entities/)
@@ -61,7 +68,7 @@ This plugin can be used to add a slider to certain rows in an entities card. Cur
 `Time-input-row` lets you change the value of an [`input_datetime`](https://www.home-assistant.io/components/input_datetime/) right on the entities card, without having to open up its more-info dialog.
 
 ## [dummy-entity-row](https://github.com/thomasloven/lovelace-dummy-entity-row)
-`Dummy-entity-row` is a normal entity row, except it has no controls. No toggles, no buttons, no values. Probably most useful as a header for [fold-entity-row](#fold-entity-row)
+`Dummy-entity-row` is a normal entity row, except it has no controls. No toggles, no buttons, no values. Just the icon and name. Probably most useful as a header for [fold-entity-row](#fold-entity-row)
 
 # Utilities
 
