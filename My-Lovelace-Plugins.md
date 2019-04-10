@@ -47,10 +47,10 @@ General instructions for how to install, use and debug lovelace plugins can be f
 `Useful-markdown-card` is a replacement for the core [markdown card](https://www.home-assistant.io/lovelace/markdown/). The difference is that the `useful-markdown-card` can display entity states and change its contents dynamically to reflect state changes.
 
 ## [more-info-card](https://github.com/thomasloven/lovelace-more-info-card)
-`More-info-card` takes the more-info dialog of an entity, and places it in a card in your lovelace view.
+`More-info-card` takes the more-info dialog of an entity, and places it in a card in your lovelace view. This can actually be useful inside a [popup-card](#popup-card).
 
 ## [theme-maker](https://github.com/thomasloven/lovelace-theme-maker)
-`Theme-maker` is a card which helps you design and try out home-assistant themes.
+`Theme-maker` is a card which helps you design and try out home-assistant themes with live preview.
 
 # Entity rows
 Entity rows are meant to be used in an [entities card](https://www.home-assistant.io/lovelace/entities/)
