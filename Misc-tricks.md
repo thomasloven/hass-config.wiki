@@ -1,4 +1,6 @@
 # YAML
+I wrote a [short description](http://thomasloven.com/blog/2018/08/YAML-For-Nonprogrammers/) of how YAML works aimed at people who normally don't program. Some texts here will repeat some of the things in that description.
+
 ## Node anchors
 
 YAML node anchors is a simple way to reuse code in Home Assistant configuration files.
