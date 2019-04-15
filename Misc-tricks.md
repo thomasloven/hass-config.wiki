@@ -95,3 +95,44 @@ In my coffee maker control package, I define a node anchor [`&cfe_switch`](https
 
 ### Translations / user customization
 If you design a very good package, you may want to distribute it to other users. It might then be a good idea to put a number of definitions near the top of the code, in a `customize:` section, for example, with values the user may want to customize. This might be things like output messages, time offsets, entity ids etc.
+
+# Lovelace
+
+## Card/Element/Entity row triality
+In Lovelace, there are three things that can be replaced with custom elements. Those are cards, [`picture-elements`](https://www.home-assistant.io/lovelace/picture-elements/) elements and [`entities`](https://www.home-assistant.io/lovelace/entities/) rows (I'll just call them "things").
+
+To replace either of them with a custom element you set the `type:` attribute of the thing to `custom:<tag>` where `<tag>` is the html element name of the thing, such as `card-modder`, `slider-entity-row` or `radial-menu`.
+
+Now here's the magic part. All things have the same interface, and can be used interchangeably. They are not *meant* to be, but it *is* possible. Furthermore, all built-in things have a `<tag>` that can be used to put them anywhere in the same way. The tag is usually on the form `hui-<name>-<thing>`, such as `hui-glance-card` or `hui-state-icon-element`. The best way to find the names are from the names of the source files for [cards](https://github.com/home-assistant/home-assistant-polymer/tree/dev/src/panels/lovelace/cards), [elements](https://github.com/home-assistant/home-assistant-polymer/tree/dev/src/panels/lovelace/elements) and [entity rows](https://github.com/home-assistant/home-assistant-polymer/tree/dev/src/panels/lovelace/entity-rows) (there's also a few [special rows](https://github.com/home-assistant/home-assistant-polymer/tree/dev/src/panels/lovelace/special-rows).
+
+Example:
+```yaml
+- type: entities
+  entities:
+    - light.bed_light
+    - type: custom:hui-glance-card
+      entities:
+        - light.bed_light
+        - light.kithen_lights
+    - light.kitchen_lights
+
+- type: custom:hui-state-icon-element
+  entity: light.bed_light
+
+- type: picture-elements
+  image: http://placekitten.com/g/800/600
+  elements:
+    - type: custom:hui-markdown-card
+      style:
+        # Note that left and top are required, but any style added here will be applied to the thing
+        # The google search word you're looking for is "CSS"
+        left: 50%
+        top: 50%
+        border: solid 5xp red
+        # Any variable that can be used in a theme can be used as well, but preceded with two dashes and enclosed in quotes
+        "--ha-card-background": rgba(0,0,128,0.5)
+        "--primary-text-color": white
+      content: |
+        # Hello!
+```
+![Skärmavbild 2019-04-15 kl  10 46 04](https://user-images.githubusercontent.com/1299821/56119107-b7b8ed00-5f6b-11e9-8082-ecbf813e1b1a.png)
