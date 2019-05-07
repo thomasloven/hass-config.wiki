@@ -140,3 +140,5 @@ In Google Chrome, the best way to clear your cache is:
 - Press F12 to open the developers console
 - Right click the refresh button to the left of the address bar
 - Select the bottom option to reset the cache and perform a hard refresh.
+
+In Safari, the easiest way is to press Option+Command+E to clear cache, followed by Command+R to refresh the page.
