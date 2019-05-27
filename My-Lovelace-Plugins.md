@@ -14,7 +14,6 @@ General instructions for how to install, use and debug lovelace plugins can be f
 - [slider-entity-row](#slider-entity-row)
 - [fold-entity-row](#fold-entity-row)
 - [toggle-lock-entity-row](#toggle-lock-entity-row)
-- [time-input-row](#time-input-row)
 - [dummy-entity-row](#dummy-entity-row)
 
 [Utilities](#utilities)
@@ -63,9 +62,6 @@ This plugin can be used to add a slider to certain rows in an entities card. Cur
 
 ## [toggle-lock-entity-row](https://github.com/thomasloven/lovelace-toggle-lock-entity-row)
 `Toggle-lock-entity-row` can help you avoid accidentally toggling an entity by making you click it twice.
-
-## [time-input-row](https://github.com/thomasloven/lovelace-time-input-row)
-`Time-input-row` lets you change the value of an [`input_datetime`](https://www.home-assistant.io/components/input_datetime/) right on the entities card, without having to open up its more-info dialog.
 
 ## [dummy-entity-row](https://github.com/thomasloven/lovelace-dummy-entity-row)
 `Dummy-entity-row` is a normal entity row, except it has no controls. No toggles, no buttons, no values. Just the icon and name. Probably most useful as a header for [fold-entity-row](#fold-entity-row)
