@@ -43,7 +43,7 @@ Place the icons in `<your venv directory>/lib/python3.7/site-packages/hass_front
 
 **Docker install**
 
-You can probably mount a directory containing your icons with `-v "icons_directory/:/usr/local/lib/python3.6/site-packages/hass_frontend/icons/"`. I haven't tested it...
+You can probably mount a directory containing your icons with `-v "icons_directory/:/usr/local/lib/python3.7/site-packages/hass_frontend/icons/"`. I haven't tested it...
 
 **Hassio**
 
