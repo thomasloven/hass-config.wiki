@@ -88,7 +88,7 @@ Automatically populate a card with entities based on a number of filters. This c
 
 # Other
 
-## [browser-commmander](https://github.com/thomasloven/lovelace-browser-commander)
+## [browser-commander](https://github.com/thomasloven/lovelace-browser-commander)
 `Browser-commander` allows you a bit of controll over any browser currently viewing your lovelace configuration *from the backend*. You can e.g. use it to pop up a camera feed on your living room dashboard when someone rings the doorbell, or show a message on all screens when it's bedtime.
 
 ## [lovelace-player](https://github.com/thomasloven/lovelace-player)
