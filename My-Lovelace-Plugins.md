@@ -6,7 +6,6 @@ General instructions for how to install, use and debug lovelace plugins can be f
 - [card-tools](#card-tools)
 
 [Cards](#cards)
-- [useful-markdown-card](#useful-markdown-card)
 - [more-info-card](#more-info-card)
 - [theme-maker](#theme-maker)
 
@@ -16,8 +15,11 @@ General instructions for how to install, use and debug lovelace plugins can be f
 - [toggle-lock-entity-row](#toggle-lock-entity-row)
 - [dummy-entity-row](#dummy-entity-row)
 
+[Mods](#mods)
+- [card-mod](#card-mod)
+- [markdown-mod](#markdown-mod)
+
 [Utilities](#utilities)
-- [card-modder](#card-modder)
 - [popup-card](#popup-card)
 - [auto-entities](#auto-entities)
 - [state-switch](#state-switch)
@@ -42,9 +44,6 @@ General instructions for how to install, use and debug lovelace plugins can be f
 
 
 # Cards
-## [useful-markdown-card](https://github.com/thomasloven/lovelace-useful-markdown-card)
-`Useful-markdown-card` is a replacement for the core [markdown card](https://www.home-assistant.io/lovelace/markdown/). The difference is that the `useful-markdown-card` can display entity states and change its contents dynamically to reflect state changes.
-
 ## [more-info-card](https://github.com/thomasloven/lovelace-more-info-card)
 `More-info-card` takes the more-info dialog of an entity, and places it in a card in your lovelace view. This can actually be useful inside a [popup-card](#popup-card).
 
@@ -66,10 +65,16 @@ This plugin can be used to add a slider to certain rows in an entities card. Cur
 ## [dummy-entity-row](https://github.com/thomasloven/lovelace-dummy-entity-row)
 `Dummy-entity-row` is a normal entity row, except it has no controls. No toggles, no buttons, no values. Just the icon and name. Probably most useful as a header for [fold-entity-row](#fold-entity-row)
 
-# Utilities
+# Mods
+Mods are not quite cards, but rather plugins that changes the behavior of other elements - such as built-in cards or lovelace itself
 
-## [card-modder](https://github.com/thomasloven/lovelace-card-modder)
-`Card-modder` lets you inject CSS styles into a lovelace card. It can be used to change the looks of a single card, and has a bit more power than a Home Assistant theme. It can also be used to animate cards and to make their looks change dynamically based on e.g. the state of an entity.
+## [card-mod](https://github.com/thomasloven/lovelace-card-mod)
+`Card-mod` adds a `style:` property to *any* lovelace card (built-in or custom) which contains a `ha-card` element (which is most of them). The `style` property can be used to change the looks of the card using CSS. It can also be used to animate cards or mane their looks change dynamically based on e.g. the state of an entity.
+
+## [markdown-mod](https://github.com/thomasloven/lovelace-markdown-mod)
+`Markdown-mod` changes the [markdown](https://www.home-assistant.io/lovelace/markdown/) card to enable inserting icons in the text and change the contents dynamically based on e.g. the state of an entity.
+
+# Utilities
 
 ## [popup-card](https://github.com/thomasloven/lovelace-popup-card)
 `Popup-card` lets you replace the `more-info` dialog that normally pops up when you click e.g. an entity in an `entities` card with a card of your own design.
