@@ -40,7 +40,7 @@ General instructions for how to install, use and debug lovelace plugins can be f
 # [card-tools](https://github.com/thomasloven/lovelace-card-tools)
 `Card-tools` is a library of useful functions for custom card developers. It helps doing things such as creating cards or entity rows, get access to the LitElement base class, get information about the system or lovelace configuration, render templates etc.
 
-**Most of my cards depend on `card-tools`, and you should make sure it's installed and kept up to date.**
+**Many of my cards depend on `card-tools` (for now), and you should make sure it's installed and kept up to date.**
 
 
 # Cards
