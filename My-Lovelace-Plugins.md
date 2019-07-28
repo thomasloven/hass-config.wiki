@@ -136,7 +136,7 @@ I'm just one guy, and I have a full time job and a family. Issues not complying 
 ---
 <a href="https://www.buymeacoffee.com/uqD6KHCdJ" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/white_img.png" alt="Buy Me A Coffee" style="height: auto !important;width: auto !important;" ></a>
 
-**About the coffee button:** I got a buymecoffee account because people kept asking me for a way to show their appreciation for the work I put into my plugins and giving support.  
-I do this stuff because I like doing it, and I do it for free.  
+**About the coffee button:** I got a buymecoffee account because people kept asking me for a way to show their appreciation for the work I put into my plugins and giving support (I used to jokingly tell them to throw me a bitcoin or two, but that got old fast).  
+I do this stuff *only* because I *like* doing it, and I do it for free.  
 If you don't want to pay anything; don't, and don't feel bad about it - I won't.  
 Any money I *do* get goes straight to sponsoring my [Home Assistant Cloud](https://www.nabucasa.com/) subscription, which supports the development of Home Assistant.
