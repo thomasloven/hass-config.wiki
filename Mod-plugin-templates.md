@@ -76,7 +76,7 @@ If `<template>` is of the form `if(<condition>, <then>, <else>)` it will be repl
 
 `<condition>` should be on the form `<left> <comparison> <right>` where `<comparison>` is `==`, `!=`, `<`, `<=`, `>=` or `>`; and `<left>` and `<right>` are templates, numbers or strings.
 
-`<then>` and `<else>` can be any template - including further `if()`-expressions
+`<then>` and `<else>` can be any <template> - including further `if()`-expressions
 
 **Example**\
 `[[ if(light.bed_light == "on", "The lights are on", "It's dark") ]]` \
