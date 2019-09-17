@@ -27,7 +27,7 @@ If `www/` doesn't exist, you should create it *and then restart Home Assistant.*
 
 E.g.
 ```yaml
-tile: My awesome Lovelace config
+title: My awesome Lovelace config
 resources:
   - url: /local/plugins/card-modder.js?v=1
     type: js
