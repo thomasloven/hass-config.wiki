@@ -1,8 +1,10 @@
 The Lovelace interface can be extended with custom cards, entities, rows and various plugins.
 
+I recommend using [HACS](https://hacs.xyz/) to install and keep track of plugins. If you do, steps two and three in the installation instructions below will be different. See the docs for HACS. Steps one(!) and four, as well as the rest of this article still applies, though.
+
 # Installing a plugin
 
-For most plugins, the process is as follows.
+For most plugins, the manual process is as follows.
 
 ### 1: Read the docs
 Be sure to read the documentation of the plugin you are interested in. The process of installing it might be totally different from what I'm describing below.
