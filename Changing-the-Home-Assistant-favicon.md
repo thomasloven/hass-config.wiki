@@ -1,3 +1,9 @@
+#Update:
+I made an integration for this: [hass-favicon](https://github.com/thomasloven/hass-favicon)
+It's much better than the methods described below.
+
+---
+
 I keep a tab with my Home Assistant interface open in my browser at all times.
 
 I also often keep a tab open with my [dev server](https://github.com/thomasloven/hass-config/wiki/Dev-Setup) open.
