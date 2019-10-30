@@ -1,4 +1,4 @@
-# Update:
+### Update:
 I made an integration for this: [hass-favicon](https://github.com/thomasloven/hass-favicon)
 It's much better than the methods described below.
 
