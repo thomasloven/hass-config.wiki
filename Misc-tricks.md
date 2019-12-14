@@ -49,7 +49,7 @@ key4: value4
 ```
 
 This is very useful in combination with node anchors:
-```
+```yaml
 # When you write:
 - key1: value1
   <<: &common_things
