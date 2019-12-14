@@ -51,20 +51,24 @@ key4: value4
 This is very useful in combination with node anchors:
 ```yaml
 # When you write:
-- key1: value1
+thing_a:
+  key1: value1
   <<: &common_things
     key2: value2
     key3: value3
 
-- key1: valueA
+thing_b:
+  key1: valueA
   <<: *common_things
 
 
 # It will be interpreted as:
-- key1: value1
+thing_a:
+  key1: value1
   key2: value2
   key3: value3
-- key1: valueA
+thing_b:
+  key1: valueA
   key2: value2
   key3: value3
 ```
