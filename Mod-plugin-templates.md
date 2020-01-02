@@ -3,7 +3,7 @@ A number of my plugins use what I call *templates* for dynamically updating cont
 Currently, templates are used by:
 - [markdown-mod](https://github.com/thomasloven/lovelace-markdown-mod)
 - ~~[card-mod](https://github.com/thomasloven/lovelace-card-mod)~~
-- [state-switch](https://github.com/thomasloven/lovelace-state-switch) (kind of)
+- ~~[state-switch](https://github.com/thomasloven/lovelace-state-switch) (kind of)~~
 - [secondary-info-entity-row](https://github.com/custom-cards/secondaryinfo-entity-row) by [MizterB](https://github.com/MizterB)
 
 ## Usage
