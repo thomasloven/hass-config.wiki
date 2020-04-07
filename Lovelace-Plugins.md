@@ -15,16 +15,43 @@ Most plugins are distributed as a single `.js` file, e.g. `card-modder.js`.
 Make sure you get the Raw version if downloading from Github.
 ![Get Raw file](https://user-images.githubusercontent.com/1299821/51411015-92803280-1b66-11e9-832f-bdc525f650da.png)
 
-Place the file somewhere in `<home assistant config>/www/` e.g. `/config/www/plugins/card-modder.js` or `~/.homeassistant/www/card-modder.js`.
+Place the file somewhere in `<home assistant config>/www/` e.g. `/config/www/plugins/card-mod.js` or `~/.homeassistant/www/card-mod.js`.
 
 If `www/` doesn't exist, you should create it *and then restart Home Assistant.*
 
 > Note: If you're comfortable with git, the easiest way to do this is to just navigate to `www/` and run
 > ```bash
-> git clone https://github.com/thomasloven/lovelace-card-modder
+> git clone https://github.com/thomasloven/lovelace-card-mod
 > ```
 
 ### 3: Import the plugin in your lovelace config
+#### In Home Asistant 0.107 or later
+There are two ways to import a plugin. The easiest is via the graphical user interface (GUI).
+
+1. Go to your profile  
+  At the bottom of the sidebar, there's a button with your initials in it. Click that.  
+  ![Sidebar](https://user-images.githubusercontent.com/1299821/78638951-707ae900-78ad-11ea-86c4-de437f7a8f4c.png)
+
+2. Enable "Advanced Mode"  
+  Make sure the toggle is checked
+3. Go to "Configuration"
+  The gear symbol near the bottom of the sidebar
+4. Select "Lovelace Dashboard"  
+  ![Lovelace Dashboards](https://user-images.githubusercontent.com/1299821/78639015-8ab4c700-78ad-11ea-8e98-0311af49b03e.png)
+5. Select the "Resources" tab  
+  If you don't see the tab, go back and make sure you enabled "Advanced Mode". It can be both at the top and at the bottom of the page, depending on your screen size.  
+  ![Resources Tab](https://user-images.githubusercontent.com/1299821/78639073-9f915a80-78ad-11ea-9541-fe78bcc8f288.png)
+6. Click the Plus to add a new resource.
+  The `url` is the path to your downloaded file. Replace `<config directory>/www/` with `/local/`.  
+  ![Add Resource](https://user-images.githubusercontent.com/1299821/78639377-234b4700-78ae-11ea-909b-196a9f180f02.png)
+7. Finish by clicking "Create"
+8. Refresh your browser
+
+The second way is to add the resources to the `lovelace` section of your `configuration.yaml`.
+See [Dashboards and Views](https://www.home-assistant.io/lovelace/dashboards-and-views/).
+
+
+#### In Home Assistant *earlier* than 0.107
 **If you are using [Lovelace YAML Mode](https://www.home-assistant.io/lovelace/yaml-mode/)** add a `resources:` section to your `ui-lovelace.yaml`.
 
 E.g.
