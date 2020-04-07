@@ -103,6 +103,14 @@ If you design a very good package, you may want to distribute it to other users.
 # Lovelace
 
 ## Card/Element/Entity row triality
+
+### IMPORTANT
+Since Home Assistant 0.107 this trick is not guaranteed to work. This comes down to optimization which decreases the Lovelace interface load times at the cost of having to load a few cards, rows and entities later.
+
+However, with one(sic!) more line of configuration, [hui-element](https://github.com/thomasloven/lovelace-hui-element) can be used instead. 
+
+---
+
 In Lovelace, there are three things that can be replaced with custom elements. Those are cards, [`picture-elements`](https://www.home-assistant.io/lovelace/picture-elements/) elements and [`entities`](https://www.home-assistant.io/lovelace/entities/) rows (I'll just call them "things").
 
 To replace either of them with a custom element you set the `type:` attribute of the thing to `custom:<tag>` where `<tag>` is the html element name of the thing, such as `card-modder`, `slider-entity-row` or `radial-menu`.
