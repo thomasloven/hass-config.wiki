@@ -6,11 +6,13 @@ I recommend using [HACS](https://hacs.xyz/) to install and keep track of plugins
 
 For most plugins, the manual process is as follows.
 
+Through this guide [`card-mod`](https://github.com/thomasloven/lovelace-card-mod) is used as an example only. The same process applies to any plugin, but references to e.g. `card-mod.js` will have to be replaced accordingly (I can't believe I have to make this comment!).
+
 ### 1: Read the docs
 Be sure to read the documentation of the plugin you are interested in. The process of installing it might be totally different from what I'm describing below.
 
 ### 2: Download the plugin.
-Most plugins are distributed as a single `.js` file, e.g. `card-modder.js`.
+Most plugins are distributed as a single `.js` file, e.g. `card-mod.js`.
 
 Make sure you get the Raw version if downloading from Github.
 ![Get Raw file](https://user-images.githubusercontent.com/1299821/51411015-92803280-1b66-11e9-832f-bdc525f650da.png)
@@ -58,8 +60,8 @@ E.g.
 ```yaml
 title: My awesome Lovelace config
 resources:
-  - url: /local/plugins/card-modder.js?v=1
-    type: js
+  - url: /local/plugins/card-mod.js?v=1
+    type: module
 views:
   ...
 ```
@@ -85,17 +87,19 @@ Plugins evolve, bugs are squashed, features are added.
 
 To upgrade a plugin to the latest version, there are two steps to follow.
 
+### 0: Read the documentation to see what's changed
+
 ### 1: Get the latest version of the file(s)
 See above
 
-### 2: Update the version number in the resources section.
+### 2: Home Assistant version 0.106 or earlier: Update the version number in the resources section. 
 The internet as we know it works as well as it does due to caching. When you visit a new website, your browser downloads and stores a copy of it locally, so that the next time you wish to visit it you won't have to download it again, saving time and bandwidth. Even if you didn't have a local copy saved, it's likely you still didn't get the page directly from its server. Every computer your request has to go through on the way to the target may cache the page and serve the saved version instead.
 
-This is a great thing, but can cause problems. For example, when you reload your lovelace interface after upgrading to the latest version of `card-tools.js`, your browser may think "Hey, I know this file already. No need to bother the server." and helpfully hand you the old version. Bummer.
+This is a great thing, but can cause problems. For example, when you reload your lovelace interface after upgrading to the latest version of `card-mod.js`, your browser may think "Hey, I know this file already. No need to bother the server." and helpfully hand you the old version. Bummer.
 
-However. If you use the version number described above, the browser might think "Hm... card-tools.js?v=2, eh? Well, I have a card-tools.js?v=1, but that's obviously a totally different file. Hey! Server! I want card-tools.js?v=2".
+However. If you use the version number described above, the browser might think "Hm... card-mod.js?v=2, eh? Well, I have a card-mod.js?v=1, but that's obviously a totally different file. Hey! Server! I want card-mod.js?v=2".
 
-Meanwhile, the server will (in this case) ignore anything from the `?` and on, and just serve the latest version of `card-tools.js`. Problem solved.
+Meanwhile, the server will (in this case) ignore anything from the `?` and on, and just serve the latest version of `card-mod.js`. Problem solved.
 
 ### Seriously, this is important. Every time you change anything with the .js files you MUST update the version number.
 
@@ -128,9 +132,10 @@ In the example above, the log says that the file `not-card-modder.js` can't be f
 
 #### `Cannot convert undefined or null to object at Function.getPrototypeOf`
 This is due to a change in Home Assistant 0.88 and requires an update to the card. If the card you are trying to use depends on card-tools, updating card-tools will fix it.
+As of April 2020, if you get this error it's time to give up that specific custom card and move on.
 
 #### `Uncaught SyntaxError: Unexpected token <`
-You didn't download the Raw version from github. See Install step 2 above.
+You didn't download the Raw version from github. See Install step 2 above. And if you did, see Upgrade step 2 above.
 
 #### `Uncaught SyntaxError: Unexpected identifier`
 You may have specified the resource as `type: js` when it's supposed to be `type: module`. Read the docs again to make sure.
