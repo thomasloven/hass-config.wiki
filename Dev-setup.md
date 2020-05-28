@@ -86,6 +86,8 @@ What the boot command does is:
 
 *This is likely to break at some point
 
+> Note: I use a similar docker-compose service to [test my custom lovelace plugins](https://github.com/thomasloven/lovelace-card-mod/tree/master/test).
+
 ## Usage
 So, to run this. All you need to do is go to the development root directory and run:
 ```
