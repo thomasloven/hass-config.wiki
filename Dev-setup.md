@@ -103,6 +103,14 @@ $ docker-compose up -d hass
 
 Once that's started up, you can go to `http://localhost:8123` and log in with dev:dev.
 
+### `www/` and `custom_components/`
+The `www/` and `custom_components/` directories in `config/` can be used to add functionality to Home Assistant or the frontend as usual. I like to add links to e.g. my plugins while working on them, but note that **symlinks will not work**. The links *have* to be **hard** links.
+
+Ex:
+```
+$ ln ~/code/lovelace-card-mod/card-mod.js ./config/www/card-mod.js
+```
+
 ### A note on git hooks
 The frontend repo has a number of git hooks installed. Those require node or will throw an error.
 If you don't have node installed, you can use the following script, made executable, named `node` and put somewhere on your `PATH`.
