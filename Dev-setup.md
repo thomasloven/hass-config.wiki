@@ -84,7 +84,7 @@ What the boot command does is:
 - Write a file to make Home Assistant think the onboarding is complete*
 - launch Home Assistant
 
-*This is likely to break at some point
+*This is not unlikely to break and require tweaking at some point in the future
 
 > Note: I use a similar docker-compose service to [test my custom lovelace plugins](https://github.com/thomasloven/lovelace-card-mod/tree/master/test).
 
