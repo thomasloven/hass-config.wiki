@@ -30,6 +30,8 @@ If `www/` doesn't exist, you should create it *and then restart Home Assistant.*
 #### In Home Asistant 0.107 or later
 There are two ways to import a plugin. The easiest is via the graphical user interface (GUI).
 
+With Home Assistant 2021.3 or later, click this button: [![My Home Assistant](https://my.home-assistant.io/badges/lovelace_resources.svg)](https://my.home-assistant.io/redirect/lovelace_resources) and skip to step 6 below.
+
 1. Go to your profile  
   At the bottom of the sidebar, there's a button with your initials in it. Click that.  
   ![Sidebar](https://user-images.githubusercontent.com/1299821/78638951-707ae900-78ad-11ea-86c4-de437f7a8f4c.png)
@@ -51,30 +53,6 @@ There are two ways to import a plugin. The easiest is via the graphical user int
 
 The second way is to add the resources to the `lovelace` section of your `configuration.yaml`.
 See [Dashboards and Views](https://www.home-assistant.io/lovelace/dashboards-and-views/).
-
-
-#### In Home Assistant *earlier* than 0.107
-**If you are using [Lovelace YAML Mode](https://www.home-assistant.io/lovelace/yaml-mode/)** add a `resources:` section to your `ui-lovelace.yaml`.
-
-E.g.
-```yaml
-title: My awesome Lovelace config
-resources:
-  - url: /local/plugins/card-mod.js?v=1
-    type: module
-views:
-  ...
-```
-
-The `url` is the path to your downloaded file. Replace `<config directory>/www/` with `/local/`.
-
-Adding `?v=1` will help you if you ever update the plugin. See [Updating a plugin](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins#updating-a-plugin)
-
-`type` is usually either `js` or `module`. Check the documentation for the plugin to be sure, but most of the time `js` is what you want.
-
-**If you are using the GUI editor** for Lovelace, you can add the resources section using the Raw config editor, which you reach by entering Edit mode and then clicking the three dots in the top right corner.
-![raw](https://user-images.githubusercontent.com/1299821/55429846-b14e6c80-558c-11e9-81f3-2a7099d26e0c.gif)
-
 
 ### 4: Use the plugin
 
