@@ -93,3 +93,14 @@ entitiesCard.constructor.getConfigElement();
 ```
 
 After this, the element should be accessible.
+
+## A note on stability
+This may seem "hacky" - creating elements that aren't used. Tricking the interface into doing things... won't it break in the next Home Assistant update?
+
+The answer is that it may. However, there's been many long discussions on the best way to make elements available to custom card developers, and the consensus among the core development team and a number of custom card developers is that this is in fact the best way.
+
+`window.loadCardHelpers` is a published interface that is unlikely to change without notice, and as mentioned above the `cardHelpers.importMoreInfoControl` function even exists exclusively for this purpose (the rest are used internally by Home Assistant as well).
+
+Custom cards were not meant to use the same elements as the core cards, but it has turned out to be very popular to do so. And with good reason - the elements are great ones and everyone gains from a consistent user experience.
+
+In short: the functionality described here is likely here to stay.
