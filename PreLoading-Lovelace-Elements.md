@@ -86,7 +86,7 @@ Luckily, all cards with an editor expose a function that loads their editor:
 ```js
 // First we get an entities card element
 const cardHelpers = await window.loadCardHelpers();
-const entitiesCard = cardHelpers.createCardElement({type: "entities", entities: []}); // A valid config avoids errors
+const entitiesCard = await cardHelpers.createCardElement({type: "entities", entities: []}); // A valid config avoids errors
 
 // Then we make it load its editor through the static getConfigElement method
 entitiesCard.constructor.getConfigElement();
