@@ -68,3 +68,28 @@ if (!customElements.get("ha-gauge")) {
   cardHelpers.createCardElement({type: "gauge"});
 }
 ```
+
+## Elements used elsewhere
+This same approach will work for any element used in a card, badge, picture-elements-element, entities card row, card header or card footer.
+There's even a function in the customCardHelpers to load more-info dialogs so we can use the elements in those which exists exclusively for this purpose.
+
+Check them out:
+https://github.com/home-assistant/frontend/blob/dev/src/panels/lovelace/custom-card-helpers.ts
+
+
+## Editor elements
+We can also access elements used in card editors, but that's a little bit more tricky.
+
+Say we want an `ha-entity-picker` element. That's used in the `entities` card editor, so we need to load that one.
+Luckily, all cards with an editor expose a function that loads their editor:
+
+```js
+// First we get an entities card element
+const cardHelpers = await window.loadCardHelpers();
+const entitiesCard = cardHelpers.createCardElement({type: "entities", entities: []}); // A valid config avoids errors
+
+// Then we make it load its editor through the static getConfigElement method
+entitiesCard.constructor.getConfigElement();
+```
+
+After this, the element should be accessible.
