@@ -95,7 +95,7 @@ entitiesCard.constructor.getConfigElement();
 After this, the element should be accessible.
 
 ## A note on stability
-This may seem "hacky" - creating elements that aren't used. Tricking the interface into doing things... won't it break in the next Home Assistant update?
+This may seem "hacky". Creating elements that aren't used. Tricking the interface into doing things... won't it break in the next Home Assistant update?
 
 The answer is that it may. However, there's been many long discussions on the best way to make elements available to custom card developers, and the consensus among the core development team and a number of custom card developers is that this is in fact the best way.
 
