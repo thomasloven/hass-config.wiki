@@ -53,9 +53,9 @@ And that's it. We can even run this in the console to verify it works:
 ```js
 > customElements.get("ha-gauge")
 <- undefined
-> const cardHelpers = await window.loadCardHelpers();
-<- undefined
-> cardHelpers.createCardElement({type: "gauge"});
+> cardHelpers = await window.loadCardHelpers()
+<- Module {…}
+> cardHelpers.createCardElement({type: "gauge"})
 <- <hui-gauge-card>​</hui-gauge-card>​
 > customElements.get("ha-gauge")
 <- class r extends t{constructor(...t){super(...t),e(this)}}
