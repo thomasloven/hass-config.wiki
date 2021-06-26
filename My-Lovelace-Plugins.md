@@ -1,3 +1,11 @@
+# THIS LIST IS DEPRECATED
+
+You can find all my plugins in [HACS](https://hacs.xyz) under "Frontend" or "Integrations".
+
+They are also all here: https://github.com/thomasloven
+
+<!--
+
 This is a listing of my plugins for Home Assistant in general and the Lovelace frontend in particular.
 
 General instructions for how to install, use and debug lovelace plugins can be found [here](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins).
@@ -132,6 +140,8 @@ Please note that a propper bug report should contain the following:
 - Relevant screenshots
 
 I'm just one guy, and I have a full time job and a family. Issues not complying with this may be deemed unworthy of what little time I have, and closed without comment.
+
+-->
 
 ---
 <a href="https://www.buymeacoffee.com/uqD6KHCdJ" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/white_img.png" alt="Buy Me A Coffee" style="height: auto !important;width: auto !important;" ></a>
