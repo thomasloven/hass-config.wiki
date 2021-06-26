@@ -1,3 +1,7 @@
+### This article is aimed at developers of custom lovelace cards
+
+---
+
 Home Assistant and Lovelace makes use of a lot of custom built webcomponents.
 
 You may want to use the same ones in your custom cards to provide a consistent user experience.
