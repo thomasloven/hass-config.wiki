@@ -108,3 +108,8 @@ The answer is that it may. However, there's been many long discussions on the be
 Custom cards were not meant to use the same elements as the core cards, but it has turned out to be very popular to do so. And with good reason - the elements are great ones and everyone gains from a consistent user experience.
 
 In short: the functionality described here is likely here to stay.
+
+# ScopedRegistry
+If your card is using the ScopedRegistryHost mixin you won't have access to *any* of Home Assistants custom elements without a bit of extra work.
+
+See [this gist](https://gist.github.com/thomasloven/5f965bd26e5f69876890886c09dd9ba8) for an example.
