@@ -55,7 +55,7 @@ That's a header, a footer, a logo, a text field and two buttons.
 Each time you open that, your browser loads over 900 kB of data from 40-something different files!
 900 kB doesn't sound like much, but also consider that there's 5.6 BILLION google searches made every day. That's 5.04 petabytes of data and would be enough for bringing large chunks of the internet to a crawl with trafic congestion.
 
-Luckily, most of that data is actually the same every time. And your browser realizes this. Therefore it won't request all 900 kB from google every time, but only about 74 kB or so which contains stuff that's actually changing. The rest it stores in the **browser cache**.
+Luckily, most of that data is actually the same every time. And your browser realizes this. Therefore it won't request all 900 kB from google every time, but only about 74 kB or so which contains stuff that's actually changing. The rest will only be requested once and then stored in the **browser cache** and reused the next time.
 
 So, that brings us down to 414 terrabytes daily. That's... still a lot...
 
