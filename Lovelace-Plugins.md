@@ -131,7 +131,7 @@ Make sure to configure your [`frontend`](https://www.home-assistant.io/component
 
 - *First* make sure you have the latest version of the plugin and any dependencies (such as card-tools). Even if you didn't change anything. This includes reading the docs again - things change.
 - Update the version numbers as described in [Updating a Plugin](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins#updating-a-plugin)
-- Clear your cache (See below)
+- [clear your browser cache](https://github.com/thomasloven/hass-config/wiki/Clearing-your-browser-cache)
 - Try again
 - If it doesn't work, go through the [Common Problems](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins#common-problems) section *again*.
 - *Then* ask for help.
@@ -145,12 +145,3 @@ If you need to go that far, including as many as possible of the following point
 - What happened instead
 - What other things you have tried in order to fix it
 - Relevant screenshots
-
-### Clearing cache
-In Google Chrome, the best way to clear your cache is:
-
-- Press F12 to open the developers console
-- Right click the refresh button to the left of the address bar
-- Select the bottom option to reset the cache and perform a hard refresh.
-
-In Safari, the easiest way is to press Option+Command+E to clear cache, followed by Command+R to refresh the page.
